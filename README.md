@@ -2,6 +2,8 @@
 
 The Streamlit form collects nitrogen, phosphorus, potassium, temperature, humidity, pH and rainfall. A Random Forest trained on the bundled CSV predicts a crop label, and SQLite records prediction history.
 
+![Local prediction form and result](docs/crop-form.png)
+
 The application lives under `Downloads/precision-farming-crop-recommendation`. From that directory, create and activate a Python virtual environment, then run:
 
 ```sh
